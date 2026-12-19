@@ -3,6 +3,11 @@ services:
     backend:
         build: ./backend
         container_name:  backend
+        logging:
+          driver: "json-file"
+          options: 
+            max-size: "10m"
+            max-file: "3"
         restart: always
         volumes:
             - './backend:/backend'
@@ -12,6 +17,11 @@ services:
     frontend:
         build: ./frontend
         container_name: frontend
+        logging:
+          drive: "json-file"
+          options: 
+            max-size: "10m" 
+            max-file: "3"
         restart: always
         volumes:
             - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf
