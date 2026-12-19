@@ -40,6 +40,8 @@ The full app can be run through docker.
 - `cd website`
 - `docker-compose up --build`
 
+*HINT*: clear up disk space with `docker system prune -a --volumes`
+
 ## Server
 
 ### 1.) Create Instance and Download Files
