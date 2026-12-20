@@ -26,16 +26,6 @@ AWS EC2 -> SQL Database -> Python Backend with DS models -> Vue.JS Frontend
 
 ## Development
 
-Run two independent apps that do not communicate with each other for debugging and dev
-
-- `cd backend`
-- `set FLASK_APP=run.py` (`export FLASK_APP=run.py`)
-- `pip install -e .`
-- `flask run`
-- `cd frontend`
-- `npm install`
-- `npm run serve`
-
 The full app can be run through docker.
 - `cd website`
 - `docker-compose up --build`
