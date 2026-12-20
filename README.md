@@ -42,6 +42,43 @@ The full app can be run through docker.
 
 *HINT*: clear up disk space with `docker system prune -a --volumes`
 
+### Code with AI
+
+1. Install OpenCode:
+
+    ```bash
+    curl -fsSL https://opencode.ai/v2/install | bash
+    ```
+
+2. Create the OpenCode configuration directory and open the configuration file:
+
+    ```bash
+    mkdir -p ~/.config/opencode
+    nano ~/.config/opencode/opencode.jsonc
+    ```
+
+3. Add the following to `opencode.jsonc`:
+
+    ```jsonc
+    {
+      "$schema": "https://opencode.ai/config.json",
+      "providers": {
+        "amazon-bedrock": {
+          "settings": {
+            "region": "us-east-2"
+          }
+        }
+      },
+      "model": "amazon-bedrock/us.amazon.ergo-1.0"
+    }
+    ```
+
+4. Run OpenCode:
+
+    ```bash
+    opencode
+    ```
+
 ## Server
 
 ### 1.) Create Instance and Download Files
